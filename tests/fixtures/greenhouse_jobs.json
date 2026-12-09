@@ -1,0 +1,15 @@
+{
+  "jobs": [
+    {
+      "id": 12345,
+      "title": "Data Engineer",
+      "updated_at": "2026-12-08T10:30:00Z",
+      "location": {"name": "Berlin, Germany"},
+      "absolute_url": "https://boards.greenhouse.io/example/jobs/12345",
+      "content": "<p>Build reliable <strong>data pipelines</strong>.</p>",
+      "departments": [{"id": 7, "name": "Data"}],
+      "offices": [{"id": 2, "name": "Berlin"}]
+    }
+  ]
+}
+
