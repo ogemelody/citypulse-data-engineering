@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# CareerSignal local ingestion outputs
+.idea/
+data/raw/
+data/canonical/
+data/quarantine/
